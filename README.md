@@ -1,2 +1,2 @@
 # prime_demo
-This  is a Demo of Git &amp; Github class
+This  is a Demo of Git &amp; Github class.
